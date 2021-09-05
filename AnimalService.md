@@ -53,7 +53,7 @@ include "scripts/ArluqTools1/services/AnimalService.lua"
 
 ### Enviroment
 
-* `getEnviroment(animal, isCrated)` - Get animal enviroment suitability
+* `getEnviroment(animal)` - Get animal enviroment suitability
   * **Param:** animal _animal_
   * **Return:** _float_
 
@@ -63,17 +63,57 @@ include "scripts/ArluqTools1/services/AnimalService.lua"
 
 ### Exercise
 
+* `getExercise(animal)` - Get animal exercise stat
+  * **Param:** animal _animal_
+  * **Return:** _float_
+
+* `setExercise(animal, exercise)` - Set animal exercise stat
+  * **Param:** animal _animal_
+  * **Param:** exercise _float_
+
 ### Gender
 
 ### Health
 
+* `getHealth(animal)` - Get animal health
+  * **Param:** animal _animal_
+  * **Return:** _float_
+
+* `setHealth(animal, health)` - Set animal health
+  * **Param:** animal _animal_
+  * **Param:** health _float_
+
 ### Hunger
 
+* `getHunger(animal)` - Get animal hunger
+  * **Param:** animal _animal_
+  * **Return:** _float_
+
+* `setHunger(animal, hunger)` - Set animal hunger
+  * **Param:** animal _animal_
+  * **Param:** hunger _float_
+
 ### Hygiene
+
+* `getHygiene(animal)` - Get animal hygiene
+  * **Param:** animal _animal_
+  * **Return:** _float_
+
+* `setHygiene(animal, hygiene)` - Set animal hygiene
+  * **Param:** animal _animal_
+  * **Param:** hunger _float_
 
 ### Pregnancy
 
 ### Privacy
+
+* `getPrivacy(animal)` - Get animal privacy
+  * **Param:** animal _animal_
+  * **Return:** _float_
+
+* `setPrivacy(animal, privacy)` - Set animal privacy
+  * **Param:** animal _animal_
+  * **Param:** privacy _float_
 
 ### Rampage
 
@@ -81,12 +121,45 @@ include "scripts/ArluqTools1/services/AnimalService.lua"
 
 ### Rest
 
+* `getRest(animal)` - Get animal rest
+  * **Param:** animal _animal_
+  * **Return:** _float_
+
+* `setRest(animal, rest)` - Set animal rest
+  * **Param:** animal _animal_
+  * **Param:** rest _float_
+
 ### Social
+
+* `getSocial(animal)` - Get animal social stat
+  * **Param:** animal _animal_
+  * **Return:** _float_
+
+* `setSocial(animal, social)` - Set animal social stat
+  * **Param:** animal _animal_
+  * **Param:** social _float_
+
 
 ### Species
 
 ### Stimulation
 
+* `getStimulation(animal)` - Get animal stimulation
+  * **Param:** animal _animal_
+  * **Return:** _float_
+
+* `setStimulation(animal, stimulation)` - Set animal stimulation
+  * **Param:** animal _animal_
+  * **Param:** stimulation _float_
+
 ### Super
 
 ### Thirst
+
+* `getThirst(animal)` - Get animal thirst
+  * **Param:** animal _animal_
+  * **Return:** _float_
+
+* `setThirst(animal, thirst)` - Set animal thirst
+  * **Param:** animal _animal_
+  * **Param:** thirst _float_
