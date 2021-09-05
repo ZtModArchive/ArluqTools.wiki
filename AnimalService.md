@@ -1,7 +1,29 @@
 **AnimalService** is a class that you can use to modify animal objects.
 
+## Example Usage
+
 ```lua
+-- ArluqTools1.1 example
+-- This example turns all animals in the zoo into babies.
+include "scenario/scripts/entity.lua"
+include "scenario/scripts/token.lua"
+include "scenario/scripts/ui.lua"
+include "scenario/scripts/misc.lua"
+
 include "scripts/ArluqTools1-1/services/AnimalService.lua"
+
+function Main(args)
+    local animalList = findType("animal")
+
+    -- Loop over each animal
+    local numAnimal = table.getn(animalList)
+    for i = 1, numAnimal, 1 do
+        local animal = resolveTable(animalList[i].value)
+
+        -- use AnimalService to set age to Young
+        AnimalService.setAge(animal, "Young")
+    end
+end
 ```
 
 ## Methods
