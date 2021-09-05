@@ -39,3 +39,39 @@ include "scripts/ArluqTools1/services/AnimalService.lua"
 * `setBathroom(animal, bathroom)` - Set animal bathroom stat
   * **Param:** animal _animal_
   * **Param:** bathroom _float_
+
+### Crate
+
+### Delete
+
+### Enviroment
+
+### Exercise
+
+### Gender
+
+### Health
+
+### Hunger
+
+### Hygiene
+
+### Pregnancy
+
+### Privacy
+
+### Rampage
+
+### Release
+
+### Rest
+
+### Social
+
+### Species
+
+### Stimulation
+
+### Super
+
+### Thirst
