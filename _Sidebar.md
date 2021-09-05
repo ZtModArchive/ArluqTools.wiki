@@ -1,6 +1,6 @@
-* [[Home]]
-* [[Getting Started]]
-* Lua tools
+* **[[Home]]**
+* **[[Getting Started]]**
+* **Lua tools**
   * [[Try and Try-catch]]
-* Services
+* **Services**
   * [[AnimalService]]
