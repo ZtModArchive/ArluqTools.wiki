@@ -22,7 +22,7 @@
   * **Param:** animal _animal_
   * **Return:** _string_
 
-* `setAge(animal, ago)` - Set animal age
+* `setAge(animal, age)` - Set animal age
   * **Param:** animal _animal_
   * **Param:** age _string_
 
