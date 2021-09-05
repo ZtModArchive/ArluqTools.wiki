@@ -137,7 +137,22 @@ include "scripts/ArluqTools1/services/AnimalService.lua"
 
 ### Rampage
 
+* `getRampage(animal)` - Get animal rampage status
+  * **Param:** animal _animal_
+  * **Return:** _bool_
+
+* `triggerRampage(animal)` - Trigger a rampage
+  * **Param:** animal _animal_
+
 ### Release
+
+* `getReleaseOption(animal)` - Get whether or not an animal can be released to the wild
+  * **Param:** animal _animal_
+  * **Return:** _bool_
+
+* `setReleaseOption(animal, canBeReleased)` - Set whether or not an animal can be released to the wild
+  * **Param:** animal _animal_
+  * **Param:** canBeReleased _bool_
 
 ### Rest
 
@@ -162,6 +177,14 @@ include "scripts/ArluqTools1/services/AnimalService.lua"
 
 ### Species
 
+* `getSpecies(animal)` - Get animal species
+  * **Param:** animal _animal_
+  * **Return:** _string_
+
+* `setSpecies(animal, species)` - Set animal species
+  * **Param:** animal _animal_
+  * **Param:** species _string_
+
 ### Stimulation
 
 * `getStimulation(animal)` - Get animal stimulation
@@ -173,6 +196,18 @@ include "scripts/ArluqTools1/services/AnimalService.lua"
   * **Param:** stimulation _float_
 
 ### Super
+
+* `getSuper(animal)` - Get animal super status as a boolean
+  * **Param:** animal _animal_
+  * **Return:** _bool_
+
+* `getSuperString(animal)` - Get animal super status as sting
+  * **Param:** animal _animal_
+  * **Return:** _string_
+
+* `setSuper(animal, isSuper)` - Set animal super status
+  * **Param:** animal _animal_
+  * **Param:** isSuper _bool_
 
 ### Thirst
 
