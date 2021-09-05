@@ -12,3 +12,5 @@ Source code  and documentation (WIP) can be found on GitHub.
 
 Licence: MIT Licence
 Authors: Apodemus, Horse14t, Mjmannella, Thom
+
+Continue to [[Getting Started]]
