@@ -1,7 +1,7 @@
 **AnimalService** is a class that you can use to modify animal objects.
 
 ```lua
-include "scripts/ArluqTools1/services/AnimalService.lua"
+include "scripts/ArluqTools1-1/services/AnimalService.lua"
 ```
 
 ## Methods
