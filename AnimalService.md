@@ -1,5 +1,9 @@
 **AnimalService** is a class that you can use to modify animal objects.
 
+```lua
+include "scripts/ArluqTools1/services/AnimalService.lua"
+```
+
 ## Methods
 
 ### Adoption
@@ -26,3 +30,12 @@
   * **Param:** animal _animal_
   * **Param:** age _string_
 
+### Bathroom
+
+* `getBathroom(animal)` - Get animal bathroom stat
+  * **Param:** animal _animal_
+  * **Return:** _float_
+
+* `setBathroom(animal, bathroom)` - Set animal bathroom stat
+  * **Param:** animal _animal_
+  * **Param:** bathroom _float_
