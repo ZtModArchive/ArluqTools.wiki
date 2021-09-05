@@ -9,4 +9,4 @@ Like with most mods, you can put the z2f/zip file into the root directory of you
 
 ## Using a custom/modified ArluqTools build
 
-If you want to make your own modifications to ArluqTools, it is recommended to include that modified ArluqTools in your own mod's z2f/zip file. It is a best practice to rename the `scripts/ArluqTools1` folder to a name that is unique to your mod.
+If you want to make your own modifications to ArluqTools, it is recommended to include that modified ArluqTools in your own mod's z2f/zip file. It is a best practice to rename the `scripts/ArluqTools[version]` folder to a name that is unique to your mod.
