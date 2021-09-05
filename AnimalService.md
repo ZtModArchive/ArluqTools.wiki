@@ -42,9 +42,24 @@ include "scripts/ArluqTools1/services/AnimalService.lua"
 
 ### Crate
 
+* `setCrated(animal, isCrated)` - Set animal crated status
+  * **Param:** animal _animal_
+  * **Param:** isCrated _bool_
+
 ### Delete
 
+* `delete(animal)` - Delete animal
+  * **Param:** animal _animal_
+
 ### Enviroment
+
+* `getEnviroment(animal, isCrated)` - Get animal enviroment suitability
+  * **Param:** animal _animal_
+  * **Return:** _float_
+
+* `getEnviroment(animal, enviroment)` - Set animal enviroment suitability
+  * **Param:** animal _animal_
+  * **Param:** enviroment _float_
 
 ### Exercise
 
