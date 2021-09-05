@@ -3,7 +3,7 @@
 To install ArluqTools you can either clone this repository and zip it, or you can download it from ZT2 Round Table. A version of ArluqTools exists on LuaRocks, but it is not recommended to use LuaRocks.
 
 * [ZT2 Round Table](https://thezt2roundtable.com/viewtopic.php?p=600458#p600458) (Recommended)
-* [https://luarocks.org/modules/Zt-freak/arluqtools](LuaRocks)
+* [LuaRocks](https://luarocks.org/modules/Zt-freak/arluqtools) (Not maintained)
 
 Like with most mods, you can put the z2f/zip file into the root directory of your Zoo Tycoon 2 installation.
 
