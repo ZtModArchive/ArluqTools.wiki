@@ -73,6 +73,18 @@ include "scripts/ArluqTools1/services/AnimalService.lua"
 
 ### Gender
 
+* `getGender(animal)` - Get animal gender, returns true if male, false if female
+  * **Param:** animal _animal_
+  * **Return:** _bool_
+
+* `getGenderString(animal)` - Get animal gender as sting
+  * **Param:** animal _animal_
+  * **Return:** _string_
+
+* `setGender(animal, gender)` - Set animal gender
+  * **Param:** animal _animal_
+  * **Param:** gender _string_
+
 ### Health
 
 * `getHealth(animal)` - Get animal health
@@ -104,6 +116,14 @@ include "scripts/ArluqTools1/services/AnimalService.lua"
   * **Param:** hunger _float_
 
 ### Pregnancy
+
+* `getPregnant(animal)` - Get if animal is pregnant
+  * **Param:** animal _animal_
+  * **Return:** _bool_
+
+* `setPregnant(animal, isPregnant)` - Set animal pregnancy
+  * **Param:** animal _animal_
+  * **Param:** isPregnant _bool_
 
 ### Privacy
 
