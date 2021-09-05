@@ -10,6 +10,7 @@ This library is based on the different cheat code mods.
 ArluqTools is named after Arluq the Orca, from the Zoo Tycoon 2: Marine Mania campaign. "Arluq" itself is Inuktitut for Orca.
 
 Licence: MIT Licence
+
 Authors: Apodemus, Horse14t, Mjmannella, Thom
 
 Continue to **[[Getting Started]]**
