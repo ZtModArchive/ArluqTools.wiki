@@ -1,14 +1,22 @@
 ArluqTools 2 Roadmap:
 
 AnimalService
-- [ ] suppressing rampage
+- [ ] suppressing rampage (on-hold)
 
-- [ ] get/set variations
-- [ ] get/set skin variations
+- [ ] get/set variations (on-hold)
+- [ ] get/set skin variations (on-hold)
 
-- [ ] get/set deletable
+- [ ] get/set deletable (on-hold)
 - [ ] get/set lifespan
 - [ ] get/set reproduction
 - [ ] get/set breath
 
 - [ ] enable/disable b_showCrate
+
+New Services
+- [ ] AnimalListService
+- [ ] GuestService
+- [ ] GuestListService
+- [ ] StaffService
+- [ ] StaffListService
+- [ ] UIService
