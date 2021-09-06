@@ -7,7 +7,7 @@ AnimalService
 - [ ] get/set skin variations (on-hold)
 
 - [ ] get/set deletable (on-hold)
-- [ ] get/set lifespan
+- [x] get/set lifespan
 - [ ] get/set reproduction
 - [ ] get/set breath
 
