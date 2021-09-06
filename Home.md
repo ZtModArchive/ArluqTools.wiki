@@ -14,3 +14,5 @@ Licence: MIT Licence
 Authors: Apodemus, Horse14t, Mjmannella, Thom
 
 Continue to **[[Getting Started]]**
+
+ArluqTools2 is in the works: [[ArluqTools 2 Roadmap]]
